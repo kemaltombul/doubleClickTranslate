@@ -1,7 +1,4 @@
 # Double Click Translater
-
-![Extension Icon](assets/icons/icon128.png)
-
 **Double Click Translater** is a lightweight Chrome Extension designed for language learners and power users. It provides instant translations for selected text and automatically builds a personal vocabulary list from your history.
 
 ## Key Features
